@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RuralCashFlow — Seasonal Cash-Flow Financial Structuring &amp; Rural Advisory</title>
+  <meta name="description" content="AI-driven financial structuring and demography-aware banking, subsidy, and micro-insurance matching tailored to seasonal cash-flow cycles for rural micro-entrepreneurs, artisans, and farmers." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='10' fill='%231F5A41'/%3E%3Cpath d='M8 24C10.5 16.5 15 12 22 12C25 12 27.5 13 28 13.5' stroke='%23E5B968' stroke-width='2.6' stroke-linecap='round' fill='none'/%3E%3Cpath d='M8 25.5C13 25.5 16.5 22 19.5 18.5C22.5 15 25 13.5 28.5 13.5' stroke='%23FAF9F6' stroke-width='2.2' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='25.5' cy='22.5' r='3' fill='%23C2612E'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" id="nav-brand" aria-label="RuralCashFlow Home">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="36" height="36" rx="10" fill="#1F5A41"/>
+          <path d="M8 24C10.5 16.5 15 12 22 12C25 12 27.5 13 28 13.5" stroke="#E5B968" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M8 25.5C13 25.5 16.5 22 19.5 18.5C22.5 15 25 13.5 28.5 13.5" stroke="#FAF9F6" stroke-width="2.2" stroke-linecap="round"/>
+          <circle cx="25.5" cy="22.5" r="3" fill="#C2612E"/>
+        </svg>
+        <span>RuralCashFlow</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#problem">The Gap</a></li>
+          <li><a href="#studio">Structuring Studio</a></li>
+          <li><a href="#products">Matched Schemes</a></li>
+          <li><a href="#stories">Field Cycles</a></li>
+          <li><a href="#partners">For Lenders</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#studio" class="btn btn-primary btn-sm" id="header-cta-btn">Build Seasonal Plan</a>
+        <button class="nav-toggle" id="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobile-nav" role="navigation" aria-label="Mobile menu">
+    <ul>
+      <li><a href="#problem">The Gap</a></li>
+      <li><a href="#studio">Structuring Studio</a></li>
+      <li><a href="#products">Matched Schemes</a></li>
+      <li><a href="#stories">Field Cycles</a></li>
+      <li><a href="#partners">For Lenders</a></li>
+    </ul>
+    <a href="#studio" class="btn btn-primary" style="width:100%;">Build Seasonal Plan</a>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">Seasonal Cash-Flow Advisory · Problem Statement 3</p>
+          <h1>Capital that breathes with every harvest and festival.</h1>
+          <p class="lead">
+            Rural micro-entrepreneurs, artisans, and farmers earn in sharp seasonal waves—yet conventional banks pitch rigid monthly EMIs after the sowing or festive window has closed. RuralCashFlow uses demography-aware AI structuring to blend subsidies, timely credit, and parametric insurance around your real local calendar.
+          </p>
+          <div class="hero-ctas">
+            <a href="#studio" class="btn btn-primary" id="hero-start-btn">Structure My Capital</a>
+            <a href="#stories" class="btn btn-secondary" id="hero-stories-btn">Explore Real Cycles</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <div class="hero-metric-val tabular">35%</div>
+              <div class="hero-metric-label">Subsidy stack unlocked for eligible rural &amp; women-led units</div>
+            </div>
+            <div>
+              <div class="hero-metric-val tabular">45 days</div>
+              <div class="hero-metric-label">Pre-window trigger lead time before sowing or festive peak</div>
+            </div>
+            <div>
+              <div class="hero-metric-val tabular">3.4×</div>
+              <div class="hero-metric-label">Lower interest cost vs. informal village moneylenders</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img src="assets/hero.jpg" alt="Indian rural woman micro-entrepreneur organizing cotton handloom fabrics in a sunlit workshop" />
+          </div>
+          <div class="hero-callout" aria-label="Example seasonal window insight">
+            <div class="hero-callout-label">Live Cycle Window · Handloom &amp; Craft</div>
+            <div class="hero-callout-title">Diwali Inventory Tranche</div>
+            <div class="hero-callout-meta">
+              <span>Disburse Aug · Pause Jun–Jul</span>
+              <span class="hero-callout-save tabular">Save 18.4% APR</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Problem Comparison -->
+    <section class="section section-alt" id="problem">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">The Core Problem</span>
+          <h2>Why generic year-round credit fails seasonal livelihoods</h2>
+          <p>Static credit calculators treat a monsoon-fed soybean plot or a festive terracotta kiln like a salaried urban office job. Here is what changes when repayment and protection sync with the local cycle.</p>
+        </div>
+
+        <div class="problem-grid">
+          <!-- Conventional Banking -->
+          <article class="problem-card">
+            <div class="problem-card-tag">Conventional Banking CRMs</div>
+            <h3>Rigid schedules &amp; missed windows</h3>
+            <ul class="problem-list">
+              <li>
+                <svg class="problem-icon" viewBox="0 0 24 24" fill="none" stroke="#C2612E" stroke-width="2"><circle cx="12" cy="12" r="9"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+                <span><strong>Mismatched timing:</strong> Credit and crop insurance are pitched <em>after</em> the sowing or peak-inventory window closes, pushing owners toward 36% APR informal moneylenders.</span>
+              </li>
+              <li>
+                <svg class="problem-icon" viewBox="0 0 24 24" fill="none" stroke="#C2612E" stroke-width="2"><circle cx="12" cy="12" r="9"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+                <span><strong>Lean-month default traps:</strong> Flat monthly EMIs demand full payment during monsoon or post-harvest troughs when cash inflow drops near zero.</span>
+              </li>
+              <li>
+                <svg class="problem-icon" viewBox="0 0 24 24" fill="none" stroke="#C2612E" stroke-width="2"><circle cx="12" cy="12" r="9"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+                <span><strong>Fragmented structuring:</strong> Subsidies (PMEGP, Vishwakarma), micro-credit, and weather insurance sit in separate portals with no blended plan.</span>
+              </li>
+            </ul>
+            <div class="mini-cycle-preview">
+              <div class="mini-cycle-label">
+                <span>Flat ₹11,500/mo EMI vs. Cash Flow</span>
+                <span style="color:var(--danger);">4 deficit months</span>
+              </div>
+              <div class="mini-bars" aria-hidden="true">
+                <div class="mini-bar is-ok" style="height:58%"></div>
+                <div class="mini-bar is-ok" style="height:58%"></div>
+                <div class="mini-bar is-deficit" style="height:58%"></div>
+                <div class="mini-bar is-deficit" style="height:58%"></div>
+                <div class="mini-bar is-deficit" style="height:58%"></div>
+                <div class="mini-bar is-deficit" style="height:58%"></div>
+                <div class="mini-bar is-ok" style="height:58%"></div>
+                <div class="mini-bar is-ok" style="height:58%"></div>
+                <div class="mini-bar is-ok" style="height:58%"></div>
+                <div class="mini-bar is-ok" style="height:58%"></div>
+                <div class="mini-bar is-ok" style="height:58%"></div>
+                <div class="mini-bar is-ok" style="height:58%"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- RuralCashFlow Approach -->
+          <article class="problem-card is-ritufin">
+            <div class="problem-card-tag">RuralCashFlow Seasonal Structuring</div>
+            <h3>Pre-window, blended &amp; shock-buffered</h3>
+            <ul class="problem-list">
+              <li>
+                <svg class="problem-icon" viewBox="0 0 24 24" fill="none" stroke="#E5B968" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg>
+                <span><strong>Proactive timing triggers:</strong> Demography and region maps dispatch alerts 45 days before input purchase, sowing, or festive stocking deadlines.</span>
+              </li>
+              <li>
+                <svg class="problem-icon" viewBox="0 0 24 24" fill="none" stroke="#E5B968" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg>
+                <span><strong>Elastic step-up repayment:</strong> Principal pauses during lean months (interest-only or moratorium) and settles smoothly during harvest and festival peaks.</span>
+              </li>
+              <li>
+                <svg class="problem-icon" viewBox="0 0 24 24" fill="none" stroke="#E5B968" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg>
+                <span><strong>Unified capital stack:</strong> Automatically layers eligible government margin subsidies, low-rate formal credit, parametric insurance, and lean-month sweep savings.</span>
+              </li>
+            </ul>
+            <div class="mini-cycle-preview">
+              <div class="mini-cycle-label">
+                <span>Adaptive Seasonal Repayment</span>
+                <span style="color:#E5B968;">0 forced defaults</span>
+              </div>
+              <div class="mini-bars" aria-hidden="true">
+                <div class="mini-bar is-ok" style="height:48%"></div>
+                <div class="mini-bar is-ok" style="height:52%"></div>
+                <div class="mini-bar is-grace" style="height:14%"></div>
+                <div class="mini-bar is-grace" style="height:12%"></div>
+                <div class="mini-bar is-grace" style="height:12%"></div>
+                <div class="mini-bar is-grace" style="height:16%"></div>
+                <div class="mini-bar is-ok" style="height:64%"></div>
+                <div class="mini-bar is-ok" style="height:82%"></div>
+                <div class="mini-bar is-ok" style="height:98%"></div>
+                <div class="mini-bar is-ok" style="height:78%"></div>
+                <div class="mini-bar is-ok" style="height:46%"></div>
+                <div class="mini-bar is-ok" style="height:36%"></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive AI Structuring Studio -->
+    <section class="section" id="studio">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Interactive Advisory Engine</span>
+          <h2>Seasonal Cash-Flow Structuring Studio</h2>
+          <p>Select your livelihood, region, and household category. Our structuring engine builds a tailored 12-month repayment curve, blends subsidies with micro-credit and insurance, and flags exact pre-window action dates.</p>
+        </div>
+
+        <div class="studio-shell">
+          <!-- Top Bar -->
+          <div class="studio-topbar">
+            <div class="studio-archetypes" role="tablist" aria-label="Enterprise Archetype">
+              <button class="seg-btn active" data-archetype="farmer" id="tab-farmer" role="tab" aria-selected="true">Smallholder Farmer</button>
+              <button class="seg-btn" data-archetype="artisan" id="tab-artisan" role="tab" aria-selected="false">Festive Artisan / Weaver</button>
+              <button class="seg-btn" data-archetype="dairy" id="tab-dairy" role="tab" aria-selected="false">Village Dairy &amp; Kirana</button>
+            </div>
+            <div class="studio-topbar-actions">
+              <button class="btn btn-secondary btn-sm" id="save-plan-btn">Save Plan</button>
+              <button class="btn btn-primary btn-sm" id="print-plan-btn">Export Brief</button>
+            </div>
+          </div>
+
+          <div class="studio-layout">
+            <!-- Left Controls -->
+            <aside class="studio-controls" aria-label="Demographic and Financial Inputs">
+              <div class="control-group">
+                <label for="region-select">State &amp; Agro-Economic Region</label>
+                <select id="region-select" class="control-select">
+                  <option value="maharashtra">Maharashtra (Vidarbha)</option>
+                  <option value="up">Uttar Pradesh (Eastern)</option>
+                  <option value="tn">Tamil Nadu (Cauvery Delta)</option>
+                  <option value="rajasthan">Rajasthan (Shekhawati)</option>
+                  <option value="odisha">Odisha (Coastal)</option>
+                </select>
+              </div>
+
+              <div class="control-group">
+                <label for="turnover-range">
+                  <span>Est. Annual Turnover</span>
+                  <span class="control-value" id="turnover-display">₹3,60,000</span>
+                </label>
+                <input type="range" id="turnover-range" class="control-range" min="120000" max="1200000" step="20000" value="360000" />
+                <div class="range-bounds"><span>₹1.2L</span><span>₹12L</span></div>
+              </div>
+
+              <div class="control-group">
+                <label for="capital-range">
+                  <span>Working Capital Needed</span>
+                  <span class="control-value" id="capital-display">₹1,20,000</span>
+                </label>
+                <input type="range" id="capital-range" class="control-range" min="30000" max="400000" step="10000" value="120000" />
+                <div class="range-bounds"><span>₹30k</span><span>₹4L</span></div>
+              </div>
+
+              <div class="control-group">
+                <label>Demographic / Subsidy Category</label>
+                <div class="pill-choices" id="category-choices">
+                  <button type="button" class="pill-choice active" data-cat="women">Women-Led</button>
+                  <button type="button" class="pill-choice" data-cat="scst">SC/ST Marginal</button>
+                  <button type="button" class="pill-choice" data-cat="shg">SHG / FPO</button>
+                  <button type="button" class="pill-choice" data-cat="general">General</button>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <label for="collateral-select">Asset / Collateral Profile</label>
+                <select id="collateral-select" class="control-select">
+                  <option value="none">No Collateral (Micro / SHG)</option>
+                  <option value="land">Small Land / Handloom</option>
+                  <option value="equip">Livestock / Shop Equipment</option>
+                </select>
+              </div>
+
+              <div class="control-group">
+                <label>Primary Seasonal Risk</label>
+                <div class="pill-choices" id="risk-choices">
+                  <button type="button" class="pill-choice active" data-risk="weather">Weather / Rain</button>
+                  <button type="button" class="pill-choice" data-risk="demand">Demand Dip</button>
+                  <button type="button" class="pill-choice" data-risk="inputs">Input Inflation</button>
+                </div>
+              </div>
+
+              <div class="saved-plans-bar" id="saved-plans-bar">
+                <div class="saved-plans-title">Saved Scenarios</div>
+                <div class="saved-plan-list" id="saved-plan-list">
+                  <div style="font-size:0.78rem; color:var(--ink-muted);">No saved plans yet. Click "Save Plan" to compare profiles.</div>
+                </div>
+              </div>
+            </aside>
+
+            <!-- Right Dynamic Output -->
+            <div class="studio-output" id="studio-output">
+              <!-- KPI Summary -->
+              <div class="kpi-row">
+                <div class="kpi-box is-highlight">
+                  <div class="kpi-label">Effective Blended APR</div>
+                  <div class="kpi-value" id="kpi-apr">5.8%</div>
+                  <div class="kpi-sub" id="kpi-apr-sub">vs 36% informal lender</div>
+                </div>
+                <div class="kpi-box">
+                  <div class="kpi-label">Annual Interest Saved</div>
+                  <div class="kpi-value" id="kpi-savings">₹36,240</div>
+                  <div class="kpi-sub">vs informal village credit</div>
+                </div>
+                <div class="kpi-box">
+                  <div class="kpi-label">Subsidy / Grant Layer</div>
+                  <div class="kpi-value" id="kpi-subsidy">₹36,000</div>
+                  <div class="kpi-sub" id="kpi-subsidy-sub">30% eligible margin</div>
+                </div>
+                <div class="kpi-box">
+                  <div class="kpi-label">Lean Months Protected</div>
+                  <div class="kpi-value" id="kpi-protected">4 mo</div>
+                  <div class="kpi-sub" id="kpi-protected-sub">vs 4 EMI deficit months</div>
+                </div>
+              </div>
+
+              <!-- 12-Month Cash-Flow vs Repayment SVG Chart -->
+              <div class="studio-panel">
+                <div class="studio-panel-head">
+                  <div>
+                    <h3>12-Month Cash-Flow vs. Repayment Schedule</h3>
+                    <p class="studio-panel-sub" id="chart-subtitle">Hover or tap any month to inspect income, moratorium rules, and trigger dates.</p>
+                  </div>
+                  <div class="chart-legend">
+                    <span class="legend-item"><span class="legend-swatch" style="background:hsl(40, 58%, 74%);"></span>Monthly Income</span>
+                    <span class="legend-item"><span class="legend-swatch" style="background:#1F5A41;"></span>RuralCashFlow Flexible EMI</span>
+                    <span class="legend-item"><span class="legend-line"></span>Flat Bank EMI</span>
+                  </div>
+                </div>
+
+                <div class="chart-wrap">
+                  <svg id="cashflow-svg" class="cashflow-svg" viewBox="0 0 740 270" role="img" aria-label="12-month seasonal cash flow compared to flexible and flat bank EMI"></svg>
+                </div>
+
+                <div class="month-inspector" id="month-inspector">
+                  <!-- Populated dynamically -->
+                </div>
+              </div>
+
+              <!-- Blended Capital Stack -->
+              <div class="studio-panel">
+                <div class="studio-panel-head">
+                  <div>
+                    <h3>Automated Blended Capital Structure</h3>
+                    <p class="studio-panel-sub">Combining subsidies, subsidized formal credit, insurance, and sweep savings into one plan.</p>
+                  </div>
+                  <strong class="tabular" id="stack-total-label" style="color:var(--green-dark); font-size:0.95rem;">Total Target: ₹1,20,000</strong>
+                </div>
+
+                <div class="stack-bar" id="stack-bar" role="img" aria-label="Proportional breakdown of blended capital structure"></div>
+                <div class="stack-grid" id="stack-grid"></div>
+              </div>
+
+              <!-- 4-Quarter Timing Action Strip -->
+              <div class="studio-panel">
+                <div class="studio-panel-head">
+                  <div>
+                    <h3>Pre-Window Action Calendar</h3>
+                    <p class="studio-panel-sub">Triggers fired ahead of sowing, inventory procurement, and monsoon risk cutoffs.</p>
+                  </div>
+                </div>
+                <div class="quarter-strip" id="quarter-strip"></div>
+              </div>
+
+              <!-- Interactive Context-Aware AI Advisor -->
+              <div class="advisor-box" id="advisor-box">
+                <div class="advisor-head">
+                  <h4>Ask the RuralCashFlow Structuring Advisor</h4>
+                  <span style="font-size:0.75rem; color:var(--green); font-weight:600;">Context-aware to your active profile</span>
+                </div>
+                <div class="advisor-prompts">
+                  <button type="button" class="prompt-chip" data-q="Why are my repayments paused during lean months?">Why pause lean months?</button>
+                  <button type="button" class="prompt-chip" data-q="How do I claim my eligible government subsidy?">How to claim subsidy?</button>
+                  <button type="button" class="prompt-chip" data-q="What happens if monsoon or demand is delayed by 30 days?">If peak is delayed?</button>
+                  <button type="button" class="prompt-chip" data-q="Compare total cost against an informal moneylender.">Compare vs moneylender</button>
+                </div>
+                <div class="advisor-messages" id="advisor-messages" aria-live="polite">
+                  <div class="adv-msg is-ai">I have loaded your seasonal model. Ask me why specific months receive a moratorium, which documents unlock your subsidy tier, or how parametric insurance reacts to a delayed season.</div>
+                </div>
+                <form class="advisor-form" id="advisor-form">
+                  <input type="text" class="advisor-input" id="advisor-input" placeholder="Ask about EMI timing, subsidies, collateral, or insurance..." />
+                  <button type="submit" class="btn btn-primary btn-sm">Ask</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Demography-Aware Banking & Insurance Marketplace -->
+    <section class="section section-alt" id="products">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Demography-Aware Matching</span>
+          <h2>Matched Banking, Subsidy &amp; Insurance Catalog</h2>
+          <p>Every product below dynamically recalculates its <strong>Match Score</strong> based on the livelihood, state, collateral, and category selected in the Structuring Studio above.</p>
+        </div>
+
+        <div class="filter-tabs" id="product-filters" role="tablist" aria-label="Product categories">
+          <button class="seg-btn active" data-filter="all">All Products</button>
+          <button class="seg-btn" data-filter="credit">Seasonal Credit</button>
+          <button class="seg-btn" data-filter="subsidy">Subsidies &amp; Grants</button>
+          <button class="seg-btn" data-filter="insurance">Micro-Insurance</button>
+          <button class="seg-btn" data-filter="savings">Lean-Month Savings</button>
+        </div>
+
+        <div class="products-grid" id="products-grid">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Field Personas / Real Cycle Stories -->
+    <section class="section" id="stories">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Real Economic Cycles</span>
+          <h2>See how different rural livelihoods structure capital</h2>
+          <p>Load any archetype straight into the Structuring Studio to inspect its monthly cash-flow curve, blended subsidy ratio, and pre-window banking triggers.</p>
+        </div>
+
+        <div class="stories-grid">
+          <article class="story-card">
+            <img class="story-img" src="assets/farmer.jpg" alt="Indian smallholder farmer inspecting golden paddy harvest stalks at sunrise" />
+            <div class="story-body">
+              <div class="story-loc">Yavatmal · Vidarbha, Maharashtra</div>
+              <h3>Rameshwar Patil — Kharif Soybean &amp; Rabi Pulses</h3>
+              <p>Faces 4 near-zero income months during monsoon sowing before harvesting 62% of annual revenue between Oct and Dec. Switched from 36% informal input loans to KCC + PMFBY with an Aug–Sep moratorium.</p>
+              <div class="story-stats">
+                <span><strong>₹1.4L</strong>Capital</span>
+                <span><strong>4.0%</strong>Net APR</span>
+                <span><strong>₹44.8k</strong>Saved/yr</span>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm load-persona-btn" data-persona="rameshwar">Load Profile in Studio</button>
+            </div>
+          </article>
+
+          <article class="story-card">
+            <img class="story-img" src="assets/artisan.jpg" alt="Indian rural potter shaping terracotta lamps on a wheel inside a sunlit workshop" />
+            <div class="story-body">
+              <div class="story-loc">Khurja · Eastern Uttar Pradesh</div>
+              <h3>Gopal Prajapati — Terracotta &amp; Festive Lamps</h3>
+              <p>Needs clay, kiln fuel, and helper wages in August—well before Diwali and wedding-season orders pay out in Oct–Nov. Stacked PM Vishwakarma toolkit grant with Mudra festive-peak repayment.</p>
+              <div class="story-stats">
+                <span><strong>₹90k</strong>Capital</span>
+                <span><strong>5.2%</strong>Net APR</span>
+                <span><strong>₹27.7k</strong>Saved/yr</span>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm load-persona-btn" data-persona="gopal">Load Profile in Studio</button>
+            </div>
+          </article>
+
+          <article class="story-card">
+            <img class="story-img" src="assets/microbiz.jpg" alt="Indian woman running a rural village dairy and organic grain shop" />
+            <div class="story-body">
+              <div class="story-loc">Thanjavur · Cauvery Delta, Tamil Nadu</div>
+              <h3>Lakshmi Devi — Dairy &amp; Organic Grain Kirana</h3>
+              <p>Balanced base dairy revenue dips slightly during peak summer fodder scarcity and spikes during Pongal and harvest months. Paired SHG-Bank Linkage with livestock parametric shield and sweep RD.</p>
+              <div class="story-stats">
+                <span><strong>₹2.2L</strong>Capital</span>
+                <span><strong>6.1%</strong>Net APR</span>
+                <span><strong>₹65.7k</strong>Saved/yr</span>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm load-persona-btn" data-persona="lakshmi">Load Profile in Studio</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Institutional / Partner Banks Band -->
+    <section class="section section-alt" id="partners">
+      <div class="container partners-grid">
+        <div>
+          <span class="eyebrow">For Banks, RRBs &amp; MFIs</span>
+          <h2>Replace static credit scores with seasonal intelligence</h2>
+          <p style="margin-top:14px; color:var(--ink-soft); font-size:1.02rem;">
+            RuralCashFlow integrates via lightweight APIs with Regional Rural Banks, Cooperative Societies, and NBFC-MFIs to turn reactive collections into timely, lower-risk seasonal lending.
+          </p>
+          <div class="partner-points">
+            <div class="partner-point">
+              <span class="partner-point-num">01</span>
+              <div>
+                <h4>Pre-Window Origination Triggers</h4>
+                <p>Send WhatsApp/IVR and BC-agent offers 45 days before regional sowing or festive stocking—capturing demand before informal lenders step in.</p>
+              </div>
+            </div>
+            <div class="partner-point">
+              <span class="partner-point-num">02</span>
+              <div>
+                <h4>Dynamic Cash-Flow Underwriting</h4>
+                <p>Auto-generate step-up amortization curves synced to mandi calendars, block rainfall anomalies, and festival demand indices.</p>
+              </div>
+            </div>
+            <div class="partner-point">
+              <span class="partner-point-num">03</span>
+              <div>
+                <h4>One-Click Scheme &amp; Insurance Bundling</h4>
+                <p>Attach PMFBY, livestock, or fire parametric cover directly at disbursal so repayment resilience rises automatically.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="impact-calc">
+          <h3>Portfolio Resilience Simulator</h3>
+          <p>Estimate the illustrative impact of switching a rural micro-enterprise loan book from flat monthly EMIs to RuralCashFlow seasonal schedules.</p>
+
+          <div class="control-group">
+            <label for="portfolio-range">
+              <span>Active Rural Loan Book</span>
+              <span class="control-value" id="portfolio-display">₹50 Cr</span>
+            </label>
+            <input type="range" id="portfolio-range" class="control-range" min="10" max="500" step="10" value="50" />
+            <div class="range-bounds"><span>₹10 Cr</span><span>₹500 Cr</span></div>
+          </div>
+
+          <div class="control-group" style="margin-top:16px;">
+            <label for="npa-range">
+              <span>Current Lean-Month Slippage Rate</span>
+              <span class="control-value" id="npa-display">6.4%</span>
+            </label>
+            <input type="range" id="npa-range" class="control-range" min="2" max="14" step="0.2" value="6.4" />
+            <div class="range-bounds"><span>2%</span><span>14%</span></div>
+          </div>
+
+          <div class="impact-results">
+            <div class="impact-stat">
+              <div class="impact-stat-val" id="imp-saved-amt">₹1.34 Cr</div>
+              <div class="impact-stat-lbl">Annual NPA loss avoided (est. 42% drop)</div>
+            </div>
+            <div class="impact-stat">
+              <div class="impact-stat-val" id="imp-new-npa">3.7%</div>
+              <div class="impact-stat-lbl">Projected seasonal-adjusted slippage</div>
+            </div>
+            <div class="impact-stat">
+              <div class="impact-stat-val" id="imp-borrowers">4,160</div>
+              <div class="impact-stat-lbl">Households protected from lean distress</div>
+            </div>
+            <div class="impact-stat">
+              <div class="impact-stat-val" id="imp-attach">74%</div>
+              <div class="impact-stat-lbl">Est. insurance &amp; subsidy bundle rate</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand footer-brand">
+            <svg class="brand-mark" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="36" height="36" rx="10" fill="#2A6E51"/>
+              <path d="M8 24C10.5 16.5 15 12 22 12C25 12 27.5 13 28 13.5" stroke="#E5B968" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M8 25.5C13 25.5 16.5 22 19.5 18.5C22.5 15 25 13.5 28.5 13.5" stroke="#FAF9F6" stroke-width="2.2" stroke-linecap="round"/>
+              <circle cx="25.5" cy="22.5" r="3" fill="#D5733D"/>
+            </svg>
+            <span>RuralCashFlow</span>
+          </div>
+          <p style="font-size:0.88rem; max-width:340px; line-height:1.6;">
+            AI-driven financial structuring and demography-aware banking, subsidy, and insurance matching built for India's seasonal rural economy.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="#studio">Structuring Studio</a></li>
+            <li><a href="#products">Matched Schemes</a></li>
+            <li><a href="#stories">Field Cycle Profiles</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Livelihoods</h4>
+          <ul>
+            <li><a href="#studio" data-quick-arch="farmer">Smallholder Farmers</a></li>
+            <li><a href="#studio" data-quick-arch="artisan">Artisans &amp; Weavers</a></li>
+            <li><a href="#studio" data-quick-arch="dairy">Dairy &amp; Kirana Units</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Institutions</h4>
+          <ul>
+            <li><a href="#partners">RRB &amp; MFI Integration</a></li>
+            <li><a href="#partners">Portfolio Simulator</a></li>
+            <li><a href="#problem">Problem Statement 3</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 RuralCashFlow Advisory Concept · Built for Problem Statement 3</span>
+        <span>Demonstration prototype using illustrative Indian scheme rates (KCC, PMFBY, PMEGP, PM Vishwakarma, Mudra). Verify exact eligibility with participating banks.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button class="btn-icon modal-close" id="modal-close-btn" aria-label="Close modal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
